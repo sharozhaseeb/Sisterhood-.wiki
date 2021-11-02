@@ -1,165 +1,13 @@
 
 
  
-Abstract
+# Abstract
 
 The issue of women’s safety is one that has only gotten more important over time. This problem is complex and multi-disciplinary. There are sociological factors, environmental factors, psychological factors and economic factors all at play. Hence, it is equally possible to tackle this issue on all of these fronts. We are tackling this by building an android application women can use to better protect themselves, especially here as Pakistan is the fourth worst country for women according to recently released rankings of the Women, Peace and Security Index [9]. In preparation for this, we have gone through every similar application already available, and we have found a critical flaw or missing feature in all of them. In addition, many of them are in one way or another specifically for people outside of Pakistan. Hence, our mission was to build a robust application that combined all of these features, while also adding some things most useful for the women living here. The result of our work is a localized application that is incrementally better than any competitors, as well as having features not yet introduced to this space at all. As such, it is hard to give specific numbers for how much better our app is, it is as many times better as the number of apps you would have to download to replace it. Overall, our work has also revealed that this area of software development is very underdeveloped and many strides are yet to be made following our own work.
  
-Acknowledgement
+# Acknowledgement
 
 In this section, we would like to thank all the numerous women who took the time to answer our questions and fill out our surveys. This application would not be anywhere without them and their key feedback. The issue of women’s safety is far too complex for us to have made any meaningful difference in, but we thank them for allowing us to make whatever small difference we might have. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-List Of Tables
-
-Table no.	Label	Pg.
-1	UC-Registration	5
-2	UC-Login	6
-3	UC-Update Profile	7
-4	UC-Save Contact	8
-5	UC-Send Alert	9
-6	UC-Save Driver Report	10
-7	UC-View Driver Report	11
-8	UC-See Threat Area	12
-9	UC-Submit Area Report	13
-10	UC-Hide App	14
-11	Performance Requirements	16
-12	Safety Requirements	17
-13	Security Requirements	18
-14	Additional Software Quality Attributes	19
-
-
-
-
-Table no.	Label	Pg.
-15	Test Case 1 Registration	pg. 39
-16	Test Case 2 Login	pg. 40
-17	Test Case 3 Update Profile	pg. 41
-18	Test Case 4 Save Contact	pg. 42
-19	Test Case 5 Send Alert	pg. 43
-20	Test Case 6 Save Driver Records	pg. 44
-21	Test Case 7 See Threat Areas	pg. 45
-22	Test Case 8 Submit Area Review	pg. 46
-23	Test Case 9 View Driver Reports	pg. 47
-24	Test Case 10 Hide App	pg.48
-25	Summary of Test Results	pg. 50
-
-
-
-
-
-
-
-
-
-
-
-List Of Figures
-Fig.	Label	Pg.
-1	Use Case Diagram 	15
-2	Component Diagram 	20
-3	Activity Diagram 	21
-4	Collaboration Diagram 	22
-5	Sys Architecture Diagram 	23
-6	Workflow Diagram 	24
-7.1	Sign-up Screen	25
-7.2	Sign-in Screen	26
-7.3	Home Screen	27
-7.4	Live Location 	28
-7.5	Viewing threat areas Screen	29
-7.6		Clicking on reports 	30
-7.7	New Area Reports 	31
-7.8	View Area Reports 	32
-7.9	Hide App 	33
-7.10	News View	34
-7.11	New Driver Report	35
-
-
-Fig.	Label	Pg.
-7.12	View Driver Report	36
-7.13	FAQ Screen	37
-
- 
-TABLE OF CONTENTS
-Table of Contents
-Abstract	1
-Acknowledgement	2
-List of Tables……………………………………………………………………………….….3
-List of Figures…………………………………………………………………………………5
-Chapter 1.	Introduction	1
-      1.1	    Introduction	1
-      1.2	    Objectives	1
-      1.3	    Problem Statement	1
-      1.4	    Scope	2
-Chapter 2.	Requirements Analysis	3
-      2.1	   Literature Review	3
-      2.2	   User Classes and Characteristics	3
-      2.3	   Design and Implementation Constraints	4
-      2.4	   Assumptions and Dependencies	4
-      2.5	   Functional Requirements	5
-      2.5.1    UC-Registration	5
-      2.5.2    UC-Login	6
-      2.5.3    UC-Update Profile	7
-      2.5.4    UC-Save Contact	8
-      2.5.5    UC-Send Alert	9
-      2.5.6    UC-Save Driver Record	10
-      2.5.7    UC-View Driver Reports	11
-      2.5.8    UC-See Threat Area	12
-      2.5.9    UC-Submit Area Report	13
-      2.5.10  UC-Hide App	14
-      2.6	   Use Case Diagram	15
-      2.7	   Nonfunctional Requirements	16
-      2.7.1    Performance Requirements	16
-      2.7.2    Safety Requirements.	17
-      2.7.3    Security Requirements	18
-      2.7.4    Additional Software Quality Attributes	19
-      2.8	      Other Requirements………………………………………………..………...…...19
-Chapter 3.	System Design	20
-      3.1	   Application and Data Architecture	20
-      3.2	   Component Interactions and Collaborations	22
-      3.3	   System Architecture	23
-      3.4	   Architecture Evaluation	23
-      3.5	   Component-External Entities Interface	24
-      3.6	   Screenshots/Prototype	24
-      3.6.1   Workflow	24
-      3.6.2   Screens	25
-      3.7	  Other Design Details	38
-Chapter 4.	Test Specification and Results	39
-      4.1	   Test Case Specification	39
-      4.2	   Summary of Test Results	49
-Chapter 5.	Conclusion and Future Work	51
-      5.1	   Project summary	51
-      5.2	   Problems faced and lessons learned	51
-      5.3	   Future work	52
-References	53
-Appendix A	Glossary	54
-Appendix B	Deployment/Installation Guide	54
-Appendix C	User Manual	54
-
-	
-
 
 
 
@@ -186,7 +34,7 @@ Our Women’s safety software gives the women of Pakistan a few tools to help th
 Advancement in information technology and internet penetration has enhanced various services between providers and customers and security software is no exception. Streamlining certain security features would greatly reduce the threat to many women. In this regard, we are providing an easy and efficient women security management system. Here, women can send an alert message to their chosen friends and family members in the form of an SMS. Women also have the ability to hide the application from their application drawer. Women should also be able to see a ‘threat score’ of different areas of their cities.
 
  
-Chapter 2.	Requirements Analysis
+# Chapter 2.	Requirements Analysis
 
 2.1	Literature Review
 We have checked different applications that provide similar services for android and other platforms. The purpose is to check the functionality of these applications and how these applications can be improved. Lately, incidents of women abuse are growing. In these types of cases, a phone can play a very important role safeguarding women. The previous applications are below:
@@ -572,7 +420,7 @@ There are no other requirements for the application.
 
 
 
-Chapter 3.	System Design
+# Chapter 3.	System Design
 
 3.1	Application and Data Architecture
  
@@ -816,7 +664,7 @@ This is our FAQ with precise and easy to understand answers for the common user 
 
 This is a minimal app in which we prioritized maximized ease of use, we provided extra space as padding in responsive textbox in the app so in case of a magnifier being used on top of it the text would not be distorted and would remain meaning full to help disabled users, but in case of a screen size below 5 inches some of the fragments may appear as a scroll view. We chose this design as a minimalistic design loads faster and doesn’t overwhelm the user [2].
  
-Chapter 4.	Test Specification and Results
+# Chapter 4.	Test Specification and Results
 
 4.1	Test Case Specification
 
@@ -1109,7 +957,7 @@ Complete Application	TC- 1-10	7	7	0
 
 
 
-Chapter 5.	Conclusion and Future Work
+# Chapter 5.	Conclusion and Future Work
 
 5.1	Project summary
 This project attempted to tackle the problem of women’s safety from two angles. To help women avoid dangerous places and situations in the first place, and then helping them if they did find themselves in such a situation. In addition, it was supposed to mask the fact that women were using such an application to begin with. 
@@ -1128,7 +976,7 @@ An application like this is meant to be an ever-evolving process. There are seve
 ●	Making a version of the application that is much easier to use and is available in Urdu.
 ●	Providing links to most recent relevant news articles about an area.
 ●	implementing classes of threats, so each threat generates a different response.  
-References
+# References
 References from the internet;
 Alphabetically ordered with respect to title of topic.
 
@@ -1162,7 +1010,7 @@ Alphabetically ordered with respect to title of topic.
 
 
 
-Appendix A	Glossary
+# Appendix A	Glossary
 
 We for the most part kept the language used in the document simple and precise,
 There were some abbreviations used;
@@ -1172,11 +1020,11 @@ TC	– Test Case
 FAQ 	– Frequently Asked Questions 
 
 
-Appendix B	Deployment/Installation Guide
+# Appendix B	Deployment/Installation Guide
 This is a standalone application hence you only need the .apk file to install and use the app but for the complete functionality we would recommend that the device has an active internet connection.
 
 
-Appendix C	User Manual
+# Appendix C	User Manual
 This app is made to be used in stressful situations hence we kept our UI as user friendly as possible, but still we understand the need to provide a User Manual as not everyone is accustomed to technology and a Manual also help the user to understand all the features of the app as well hence the app has a self-help section with which users can help themselves and still if that’s not enough we have prepared a video going through all the functionality of the app which will be available to the users.
 
  
